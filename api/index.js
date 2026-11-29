@@ -79,6 +79,7 @@ const ACTIONS = {
   adminUserBlock: { fn: adm.adminUserBlock, admin: true, write: true },
   adminUserAdjust: { fn: adm.adminUserAdjust, admin: true, write: true },
   adminTasks: { fn: adm.adminTasks, admin: true },
+  adminTaskUsers: { fn: adm.adminTaskUsers, admin: true },
   adminUpdateTask: { fn: adm.adminUpdateTask, admin: true, write: true },
   adminCampaigns: { fn: adm.adminCampaigns, admin: true },
   adminCampaignApprove: { fn: adm.adminCampaignApprove, admin: true, write: true },
